@@ -12,7 +12,7 @@ def obtener_lista_artistas():
 
 
 def obtener_canciones_artista(nombre_artista):
-    """Obtiene todas las canciones de un artista especifico."""
+    #Obtiene todas las canciones de un artista especifico.
     try:
         if not isinstance(nombre_artista, str) or not nombre_artista.strip():
             return []  # valida el nombre del artista

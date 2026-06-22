@@ -30,4 +30,4 @@ y diccionarios, búsquedas y filtrados en consola.
 
 ## Extras
 - las entradas estan validadas por un try except para la correcion de errores o valores ingresados no validos
-- el formato de las fechas esta en modo dd-mm-aa [def opcion_eventos_fecha():](https://github.com/DonSebita/PruebaProgramacion/blob/98382fde795ad0198b79843396109c9ad0435efe/consulta_actividades/presentacion.py#L35-L36)
+- el formato de las fechas esta en modo [dd-mm-aa](https://github.com/DonSebita/PruebaProgramacion/blob/98382fde795ad0198b79843396109c9ad0435efe/consulta_actividades/presentacion.py#L35-L36)
