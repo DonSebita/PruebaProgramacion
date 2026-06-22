@@ -1,0 +1,3 @@
+from .datos import obtener_coleccion_canciones
+from .logica import (obtener_lista_artistas,obtener_canciones_artista,buscar_artistas_por_palabra,contar_canciones_artista,calcular_duracion_total)
+
